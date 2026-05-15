@@ -1,5 +1,5 @@
 """
-CDK stack for the NewRise Marketing Reddit bot.
+CDK stack for the Newrise Marketing Reddit bot.
 
 Provisions:
   - Two DynamoDB tables  (processed posts + pending comments)
@@ -124,14 +124,14 @@ class MarketingStack(Stack):
             "REDDIT_USERNAME": cfg.get("REDDIT_USERNAME", ""),
             "REDDIT_PASSWORD": cfg.get("REDDIT_PASSWORD", ""),
             "REDDIT_USER_AGENT": cfg.get(
-                "REDDIT_USER_AGENT", "NewRiseMarketingBot/1.0"
+                "REDDIT_USER_AGENT", "NewriseMarketingBot/1.0"
             ),
             "REDDIT_SUBREDDITS": cfg.get(
                 "REDDIT_SUBREDDITS",
                 "startups,SaaS,Entrepreneur,indiehackers,EntrepreneurRideAlong,microsaas,SmallBusiness",
             ),
             # App context (drives Bedrock prompts)
-            "APP_NAME": cfg.get("APP_NAME", "NewRise"),
+            "APP_NAME": cfg.get("APP_NAME", "Newrise"),
             "APP_DESCRIPTION": _require("APP_DESCRIPTION"),
             "APP_URL": cfg.get("APP_URL", ""),
             "APP_TARGET_AUDIENCE": cfg.get(
@@ -208,7 +208,7 @@ class MarketingStack(Stack):
             self,
             "ScanSchedule",
             rule_name="newrise-scan-schedule",
-            description="Triggers the NewRise feed scanner every 2 hours",
+            description="Triggers the Newrise feed scanner every 2 hours",
             schedule=events.Schedule.rate(Duration.hours(2)),
             targets=[targets.LambdaFunction(scanner_fn)],
         )

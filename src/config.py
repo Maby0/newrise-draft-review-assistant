@@ -31,7 +31,7 @@ REDDIT_CLIENT_ID = os.getenv("REDDIT_CLIENT_ID", "")
 REDDIT_CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET", "")
 REDDIT_USERNAME = os.getenv("REDDIT_USERNAME", "")
 REDDIT_PASSWORD = os.getenv("REDDIT_PASSWORD", "")
-REDDIT_USER_AGENT = os.getenv("REDDIT_USER_AGENT", "NewRiseMarketingBot/1.0")
+REDDIT_USER_AGENT = os.getenv("REDDIT_USER_AGENT", "NewriseMarketingBot/1.0")
 
 _raw_subreddits = os.getenv(
     "REDDIT_SUBREDDITS",
@@ -53,7 +53,7 @@ BEDROCK_MODEL_ID = os.getenv(
 )
 
 # ── App Details ───────────────────────────────────────────────────────────────
-APP_NAME = os.getenv("APP_NAME", "NewRise")
+APP_NAME = os.getenv("APP_NAME", "Newrise")
 APP_DESCRIPTION = _require("APP_DESCRIPTION")
 APP_URL = os.getenv("APP_URL", "")
 APP_TARGET_AUDIENCE = os.getenv("APP_TARGET_AUDIENCE", "startups and founders")

@@ -9,13 +9,13 @@ app = cdk.App()
 
 MarketingStack(
     app,
-    "NewRiseMarketing",
+    "NewriseMarketing",
     # Pin to a specific account + region so CDK doesn't produce environment-agnostic templates
     env=cdk.Environment(
         account=app.node.try_get_context("account") or None,
         region=app.node.try_get_context("region") or "us-east-1",
     ),
-    description="NewRise Marketing — automated Reddit engagement bot",
+    description="Newrise Marketing — automated Reddit engagement bot",
 )
 
 app.synth()

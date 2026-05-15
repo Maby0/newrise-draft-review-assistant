@@ -22,7 +22,7 @@ from src import reddit_client, state_manager, whatsapp_client
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
 
-app = FastAPI(title="NewRise Marketing Webhook")
+app = FastAPI(title="Newrise Marketing Webhook")
 
 
 # ── Health check ──────────────────────────────────────────────────────────────

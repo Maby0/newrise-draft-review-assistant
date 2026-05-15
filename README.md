@@ -1,4 +1,4 @@
-# NewRise Marketing — Reddit Engagement Bot
+# Newrise Marketing — Reddit Engagement Bot
 
 Automatically monitors startup/SaaS subreddits, uses AWS Bedrock (Claude) to decide
 whether a post is worth engaging with, drafts a comment, and sends it to you via
@@ -101,7 +101,7 @@ webhook URL at the end:
 
 ```
 Outputs:
-NewRiseMarketing.WebhookUrl = https://abc123.lambda-url.us-east-1.on.aws/
+NewriseMarketing.WebhookUrl = https://abc123.lambda-url.us-east-1.on.aws/
 ```
 
 ### 7. Connect Twilio
