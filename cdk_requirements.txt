@@ -1,0 +1,6 @@
+# CDK toolchain — install in your local venv, NOT in the Lambda package
+# Pin to matching versions; bump both together when upgrading CDK.
+aws-cdk-lib>=2.140.0,<3.0.0
+constructs>=10.0.0,<11.0.0
+aws-cdk.aws-lambda-python-alpha>=2.140.0a0,<3.0.0a0
+python-dotenv>=1.0.1
